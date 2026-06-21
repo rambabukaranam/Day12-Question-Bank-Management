@@ -1,0 +1,169 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+padding:20px;
+}
+
+.container{
+max-width:1400px;
+margin:auto;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.dashboard{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-bottom:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.card p{
+font-size:24px;
+font-weight:bold;
+color:#007bff;
+}
+
+.form-section{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+background:white;
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.form-actions{
+	display:flex;
+	gap:10px;
+	align-items:center;
+}
+
+.btn{
+	padding:10px 12px;
+	border:none;
+	border-radius:6px;
+	cursor:pointer;
+	background:#007bff;
+	color:#fff;
+}
+
+.btn.secondary{
+	background:#6c757d;
+}
+
+.search-actions{
+	display:flex;
+	gap:12px;
+	align-items:center;
+	margin-bottom:20px;
+}
+
+.csv-controls{
+	display:flex;
+	gap:8px;
+	align-items:center;
+}
+
+#downloadSample{
+	color:#007bff;
+	text-decoration:none;
+	font-size:14px;
+}
+
+.toast{
+	position:fixed;
+	right:20px;
+	bottom:20px;
+	z-index:1000;
+}
+
+.toast .item{
+	background: #222;
+	color:#fff;
+	padding:10px 14px;
+	margin-top:8px;
+	border-radius:6px;
+	box-shadow:0 4px 12px rgba(0,0,0,.15);
+	opacity:0.95;
+}
+
+/* Modal styles */
+.modal.hidden{ display:none; }
+.modal{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; z-index:1200; }
+.modal-backdrop{ position:absolute; inset:0; background:rgba(0,0,0,0.45); }
+.modal-content{ position:relative; background:#fff; padding:20px; border-radius:8px; width:min(720px,95%); max-height:90vh; overflow:auto; box-shadow:0 12px 40px rgba(0,0,0,0.25); z-index:1; }
+.modal-body{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin-top:10px; }
+.modal-body textarea{ grid-column:span 2; height:100px; }
+.modal-actions{ display:flex; gap:10px; justify-content:flex-end; margin-top:12px; }
+
+textarea{
+grid-column:span 2;
+height:80px;
+padding:10px;
+}
+
+input,
+select{
+padding:10px;
+}
+
+button{
+padding:10px;
+border:none;
+background:#007bff;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.search-section{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.search-section input{
+flex:1;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th{
+background:#007bff;
+color:white;
+}
+
+th,td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+tbody tr:hover{ background:#f8f9fb; }
+
+.actions button{ margin-right:6px; }
+
+.deleteBtn{ background:#dc3545; color:#fff; padding:6px 8px; border-radius:5px; border:none; cursor:pointer; }
+.editBtn{ background:#28a745; color:#fff; padding:6px 8px; border-radius:5px; border:none; cursor:pointer; }

@@ -1,0 +1,174 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question Bank Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>📚 Question Bank Management System</h1>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Total Questions</h3>
+<p id="totalQuestions">0</p>
+</div>
+
+<div class="card">
+<h3>Math Questions</h3>
+<p id="mathCount">0</p>
+</div>
+
+<div class="card">
+<h3>GK Questions</h3>
+<p id="gkCount">0</p>
+</div>
+
+<div class="card">
+<h3>English Questions</h3>
+<p id="englishCount">0</p>
+</div>
+
+</div>
+
+<!-- Add Question -->
+
+<div class="form-section">
+
+<select id="subject">
+<option value="">Select Subject</option>
+<option>Math</option>
+<option>GK</option>
+<option>English</option>
+<option>Science</option>
+</select>
+
+<select id="difficulty">
+<option value="">Difficulty</option>
+<option>Easy</option>
+<option>Medium</option>
+<option>Hard</option>
+</select>
+
+<textarea
+id="question"
+placeholder="Enter Question">
+</textarea>
+
+<input type="text" id="optionA" placeholder="Option A">
+<input type="text" id="optionB" placeholder="Option B">
+<input type="text" id="optionC" placeholder="Option C">
+<input type="text" id="optionD" placeholder="Option D">
+
+<select id="answer">
+<option value="">Correct Answer</option>
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+</select>
+
+<div class="form-actions">
+	<button id="addBtn" class="btn">Add Question</button>
+	<button id="cancelBtn" class="btn secondary">Cancel</button>
+</div>
+
+</div>
+
+<!-- Search -->
+
+<div class="search-section">
+
+<div class="search-actions">
+	<input type="text" id="search" placeholder="Search Question">
+
+	<div class="csv-controls">
+		<input type="file" id="csvInput" accept=".csv">
+		<button id="importBtn">Import CSV</button>
+		<button id="exportBtn">Export CSV</button>
+		<a id="downloadSample" href="sample_questions.csv" download>Download Sample CSV</a>
+	</div>
+</div>
+
+</div>
+
+<!-- Table -->
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Subject</th>
+<th>Difficulty</th>
+<th>Question</th>
+<th>Answer</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="questionTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<div id="toast" class="toast" aria-live="polite"></div>
+
+<!-- Edit Modal -->
+<div id="editModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+	<div class="modal-backdrop"></div>
+	<div class="modal-content" role="document">
+		<h2 id="editModalTitle">Edit Question</h2>
+		<div class="modal-body">
+			<select id="modal_subject">
+				<option value="">Select Subject</option>
+				<option>Math</option>
+				<option>GK</option>
+				<option>English</option>
+				<option>Science</option>
+			</select>
+			<select id="modal_difficulty">
+				<option value="">Difficulty</option>
+				<option>Easy</option>
+				<option>Medium</option>
+				<option>Hard</option>
+			</select>
+			<textarea id="modal_question" placeholder="Question"></textarea>
+			<input type="text" id="modal_optionA" placeholder="Option A">
+			<input type="text" id="modal_optionB" placeholder="Option B">
+			<input type="text" id="modal_optionC" placeholder="Option C">
+			<input type="text" id="modal_optionD" placeholder="Option D">
+			<select id="modal_answer">
+				<option value="">Correct Answer</option>
+				<option>A</option>
+				<option>B</option>
+				<option>C</option>
+				<option>D</option>
+			</select>
+		</div>
+		<div class="modal-actions">
+			<button id="modalSaveBtn" class="btn">Save</button>
+			<button id="modalCancelBtn" class="btn secondary">Cancel</button>
+		</div>
+	</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
